@@ -16,29 +16,22 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
 .header p{color:#6b7280;font-size:14px;line-height:1.9}
 .header p span{color:#c084fc;font-weight:700}
 
-.btns-row{display:flex;gap:14px;margin-bottom:36px;flex-wrap:wrap;justify-content:center}
-.dl-btn-main{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 36px;border-radius:100px;font-size:17px;font-weight:700;color:#fff;border:none;cursor:pointer;font-family:'Tajawal',sans-serif;transition:opacity .2s}
+.dl-btn-main{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 36px;border-radius:100px;font-size:17px;font-weight:700;color:#fff;border:none;cursor:pointer;font-family:'Tajawal',sans-serif;transition:opacity .2s;background:linear-gradient(135deg,#7c3aed,#a855f7)}
 .dl-btn-main:disabled{opacity:.4;cursor:not-allowed}
-.dl-btn-main.zip{background:linear-gradient(135deg,#7c3aed,#a855f7)}
-.dl-btn-main.all{background:rgba(168,85,247,.2);border:1.5px solid rgba(168,85,247,.4);color:#c084fc}
 .dl-btn-main:hover:not(:disabled){opacity:.85}
 .dl-btn-main svg{width:20px;height:20px}
 
-/* ===== WRAPPER: position relative, height dynamic ===== */
+/* ===== WRAPPER + SEPARATOR ===== */
 .slide-wrapper{position:relative}
+.slide-sep{width:80%;height:1px;background:linear-gradient(90deg,transparent,rgba(139,92,246,.12),transparent);margin:0 auto}
 .slide-scaler{transform-origin:top center}
 
-/* ===== SLIDE: ثابت 1080×1920 ===== */
+/* ===== SLIDE ===== */
 .slide{width:1080px;height:1920px;position:relative;overflow:hidden;flex-shrink:0}
 .slide-bg{position:absolute;inset:0;background:linear-gradient(160deg,#120024 0%,#1a0a3e 40%,#0f0520 100%);z-index:0}
 .slide-bg::before{content:'';position:absolute;top:-200px;left:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(88,28,135,.3) 0%,transparent 70%);z-index:1}
 .slide-bg::after{content:'';position:absolute;bottom:-150px;right:-150px;width:500px;height:500px;background:radial-gradient(circle,rgba(139,92,246,.15) 0%,transparent 70%);z-index:1}
 .slide-content{position:absolute;top:250px;left:0;right:0;bottom:250px;z-index:2;padding:60px 72px;display:flex;flex-direction:column}
-
-/* ===== DOWNLOAD BUTTON PER SLIDE ===== */
-.dl-per{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:20;padding:10px 28px;border-radius:100px;font-size:14px;font-weight:600;color:#f1f5f9;background:rgba(168,85,247,.7);border:1px solid rgba(168,85,247,.4);cursor:pointer;font-family:'Space Grotesk',sans-serif;letter-spacing:1px;backdrop-filter:blur(10px);transition:background .2s;display:flex;align-items:center;gap:8px}
-.slide-wrapper:hover .dl-per{background:rgba(168,85,247,.9)}
-.dl-per svg{width:16px;height:16px}
 
 /* ===== GOOGLE DECORATIONS ===== */
 .google-logo{position:absolute;z-index:1;opacity:.06;pointer-events:none;filter:grayscale(30%)}
@@ -100,23 +93,19 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   <p>
     <span>📊 المقاس:</span> 1080 × 1920 — نسبة 9:16<br>
     <span>📁 الملفات:</span> logos/google.png + screenshots/ + profile.PNG<br>
-    <span>⬇️ مرر على أي سلايد أو حمّل ZIP كامل</span>
+    <span>⬇️ اضغط الزر واحصل على ملف ZIP فيه 13 صورة جاهزة</span>
   </p>
 </div>
 
-<div class="btns-row">
-  <button class="dl-btn-main zip" id="dlZipBtn" onclick="downloadZIP()">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-    تحميل ZIP (13 صورة)
-  </button>
-</div>
+<button class="dl-btn-main" id="dlZipBtn" onclick="downloadZIP()">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+  تحميل ZIP (13 صورة)
+</button>
 
 <div class="progress-bar" id="progressBar"><div class="progress-fill" id="progressFill"></div></div>
 
 <!-- SLIDE 00: COVER -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s0">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s0">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -134,15 +123,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div style="display:flex;gap:12px;margin-top:32px"><div style="width:14px;height:14px;border-radius:50%;background:#4285F4"></div><div style="width:14px;height:14px;border-radius:50%;background:#EA4335"></div><div style="width:14px;height:14px;border-radius:50%;background:#FBBC05"></div><div style="width:14px;height:14px;border-radius:50%;background:#34A853"></div></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(0)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 01: NOTEBOOKLM -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s1">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s1">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -157,15 +142,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/notebooklm.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 02: GOOGLE GEMS -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s2">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s2">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -179,15 +160,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/gems.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 03: MIXBOARD -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s3">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s3">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -202,15 +179,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/mixboard.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 04: CODE WIKI -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s4">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s4">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -225,15 +198,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/codewiki.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 05: AI STUDIO -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s5">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s5">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -248,15 +217,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/aistudio.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(5)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 06: POMELLI -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s6">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s6">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -271,15 +236,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/pomelli.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(6)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 07: ANTIGRAVITY -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s7">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s7">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -294,15 +255,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/antigravity.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(7)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 08: VEO 3 / 3.1 -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s8">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s8">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -316,15 +273,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/veo.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(8)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 09: JULES -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s9">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s9">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -339,15 +292,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/jules.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(9)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 10: DISCO -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s10">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s10">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -362,15 +311,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="screenshot-box"><img src="screenshots/disco.png" alt=""></div>
   </div>
   <div class="watermark"><div class="watermark-avatar"><img src="profile.PNG" alt=""></div><span class="watermark-handle">@abdulrahman_.ai</span></div>
-</div>
-<button class="dl-per" onclick="downloadSlide(10)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 11: CTA — INSTAGRAM -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s11">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s11">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -390,15 +335,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
     <div class="cta-action">وأبعتلك الروابط بالخاص</div>
     <div style="display:flex;gap:12px;margin-top:48px;justify-content:center"><div style="width:14px;height:14px;border-radius:50%;background:#4285F4"></div><div style="width:14px;height:14px;border-radius:50%;background:#EA4335"></div><div style="width:14px;height:14px;border-radius:50%;background:#FBBC05"></div><div style="width:14px;height:14px;border-radius:50%;background:#34A853"></div></div>
   </div>
-</div>
-<button class="dl-per" onclick="downloadSlide(11)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
+<div class="slide-sep"></div>
 
 <!-- SLIDE 12: CTA — TIKTOK -->
-<div class="slide-wrapper">
-<div class="slide-scaler">
-<div class="slide" id="s12">
+<div class="slide-wrapper"><div class="slide-scaler"><div class="slide" id="s12">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
   <div class="google-logo google-logo-br"><img src="logos/google.png" alt=""></div>
@@ -421,15 +362,11 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <div class="tt-cta-pill follow"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg> تابع</div>
     </div>
   </div>
-</div>
-<button class="dl-per" onclick="downloadSlide(12)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD</button>
-</div>
-</div>
+</div></div></div>
 
 <script>
 var TOTAL = 13;
 
-// ===== 1. Scale + Dynamic Height (بدون margin سالب) =====
 function scaleSlides() {
   var vw = window.innerWidth;
   var s = Math.min((vw - 40) / 1080, 1);
@@ -443,48 +380,15 @@ function scaleSlides() {
 scaleSlides();
 window.addEventListener('resize', scaleSlides);
 
-// ===== 2. إخفاء الأزرار أثناء التصدير =====
 function hideControls() {
-  var els = document.querySelectorAll('.dl-per, .dl-btn-main');
+  var els = document.querySelectorAll('.dl-btn-main');
   for (var i = 0; i < els.length; i++) els[i].style.visibility = 'hidden';
 }
 function showControls() {
-  var els = document.querySelectorAll('.dl-per, .dl-btn-main');
+  var els = document.querySelectorAll('.dl-btn-main');
   for (var i = 0; i < els.length; i++) els[i].style.visibility = '';
 }
 
-// ===== 3. تصدير سلايد واحد (scale:2 لوضوح عالي) =====
-function downloadSlide(index) {
-  var slide = document.getElementById('s' + index);
-  var btn = slide.closest('.slide-wrapper').querySelector('.dl-per');
-  btn.textContent = 'جاري التحميل...';
-
-  hideControls();
-
-  html2canvas(slide, {
-    width: 1080,
-    height: 1920,
-    scale: 2,
-    useCORS: true,
-    allowTaint: true,
-    backgroundColor: '#0f0520'
-  }).then(function(canvas) {
-    var link = document.createElement('a');
-    link.download = 'slide-' + (index + 1) + '.png';
-    link.href = canvas.toDataURL('image/png');
-    link.click();
-    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> تم ✓';
-    showControls();
-    setTimeout(function() {
-      btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> DOWNLOAD';
-    }, 2000);
-  }).catch(function() {
-    btn.textContent = 'خطأ — جرب سكرين شوت';
-    showControls();
-  });
-}
-
-// ===== 4. تحميل ZIP واحد فيه كل الصور =====
 function downloadZIP() {
   var btn = document.getElementById('dlZipBtn');
   var bar = document.getElementById('progressBar');
@@ -515,7 +419,6 @@ function downloadZIP() {
         done++;
         fill.style.width = (done / TOTAL * 100) + '%';
         btn.innerHTML = '⏳ ' + done + ' / ' + TOTAL;
-
         if (done === TOTAL) {
           zip.generateAsync({ type: 'blob' }).then(function(blob) {
             var url = URL.createObjectURL(blob);
