@@ -19,7 +19,6 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
 
 .slide-content{position:absolute;top:250px;left:0;right:0;bottom:250px;z-index:2;padding:60px 72px;display:flex;flex-direction:column}
 
-/* ===== Google Logo Positions ===== */
 .google-logo{position:absolute;z-index:1;opacity:.06;pointer-events:none;filter:grayscale(30%)}
 .google-logo-tr{top:60px;left:-30px;width:340px;height:340px}
 .google-logo-br{bottom:60px;right:-50px;width:400px;height:400px}
@@ -44,8 +43,6 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
 
 .screenshot-box{margin-top:auto;border-radius:20px;overflow:hidden;border:1px solid rgba(139,92,246,.15);background:rgba(0,0,0,.3);position:relative}
 .screenshot-box img{width:100%;display:block;object-fit:cover}
-.screenshot-placeholder{width:100%;aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#4a5568;font-size:20px;font-family:'Space Grotesk',sans-serif;letter-spacing:1px}
-.screenshot-placeholder svg{width:48px;height:48px;opacity:.3}
 
 .watermark{position:absolute;bottom:260px;right:36px;display:flex;align-items:center;gap:10px;z-index:10;opacity:.45}
 .watermark-avatar{width:30px;height:30px;border-radius:50%;border:1.5px solid rgba(168,85,247,.5);background:linear-gradient(135deg,#581c87,#1a0a3e);overflow:hidden}
@@ -70,7 +67,6 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
 .cta-keyword .g-green{color:#34A853}
 .cta-action{font-size:38px;font-weight:500;color:#cbd5e1;margin-top:20px}
 .cta-before{font-size:36px;font-weight:400;color:#94a3b8;margin-bottom:16px}
-.cta-footer{margin-top:56px;font-size:22px;color:#6b7280}
 
 .tt-cta-pill{display:flex;align-items:center;gap:12px;padding:22px 40px;border-radius:100px;font-size:28px;font-weight:600;color:#f1f5f9}
 .tt-cta-pill.save{background:rgba(234,179,8,.15);border:1.5px solid rgba(234,179,8,.3)}
@@ -86,7 +82,8 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
 <div class="page-title">GOOGLE AI TOOLS — THREAD TEMPLATE</div>
 <p class="instructions">
   ١٣ سلايد — مقاس <span>1080 × 1920</span> (Reels/Stories)<br>
-  حط صورة شعار قوقل باسم <span>logos/google.png</span> عشان تظهر بالخلفية
+  حط صورة شعار قوقل: <span>logos/google.png</span><br>
+  حط صور السكرين شوت: <span>screenshots/</span>
 </p>
 
 <!-- ==================== SLIDE 00: COVER ==================== -->
@@ -141,10 +138,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>تحويل المحتوى إلى <strong>بودكاست</strong> بصوت حقيقي</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-notebooklm.png
-      </div>
+      <img src="screenshots/notebooklm.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -163,8 +157,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   <div class="slide-content">
     <div class="tag">⚡ الأداة الثانية</div>
     <div class="tool-name">GOOGLE GEMS</div>
-    <div class="tool-sub">gemini.google.com/gems</div>
-    <p class="tool-desc">أنشئ مساعدين مخصصين داخل Gemini لكل استخدام.</p>
+    <p class="tool-desc" style="margin-top:24px">أنشئ مساعدين مخصصين داخل Gemini لكل استخدام.</p>
     <ul class="tool-features">
       <li>بناء <strong>Mini Apps</strong> داخل Gemini</li>
       <li>إنشاء وكلاء <strong>AI مخصصين</strong> لكل مهمة</li>
@@ -172,10 +165,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>مشاركة Gems مع فريقك</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-gems.png
-      </div>
+      <img src="screenshots/gems.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -194,7 +184,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   <div class="slide-content">
     <div class="tag">⚡ الأداة الثالثة</div>
     <div class="tool-name">MIXBOARD</div>
-    <div class="tool-sub">mixboard.google</div>
+    <div class="tool-sub">mixboard.google.com</div>
     <p class="tool-desc">أداة للعصف الذهني البصري — نظّم أفكارك بشكل مرئي.</p>
     <ul class="tool-features">
       <li>تنظيم الأفكار على <strong>لوحات عمل</strong></li>
@@ -203,10 +193,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>تعاون مع فريقك على نفس اللوحة</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-mixboard.png
-      </div>
+      <img src="screenshots/mixboard.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -234,10 +221,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>تتبع <strong>الإصدارات</strong> والتعديلات</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-codewiki.png
-      </div>
+      <img src="screenshots/codewiki.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -265,10 +249,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>اختبار وتحسين <strong>البرومبتات</strong></li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-aistudio.png
-      </div>
+      <img src="screenshots/aistudio.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -287,7 +268,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   <div class="slide-content">
     <div class="tag">⚡ الأداة السادسة</div>
     <div class="tool-name">POMELLI</div>
-    <div class="tool-sub">pomelli.google</div>
+    <div class="tool-sub">labs.google.com/pomelli</div>
     <p class="tool-desc">أداة تصميم بصري بالذكاء الاصطناعي من جوجل.</p>
     <ul class="tool-features">
       <li>إنشاء <strong>صور</strong> ومحتوى بصري</li>
@@ -296,10 +277,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>توليد صور عالية الجودة بال prompts</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-pomelli.png
-      </div>
+      <img src="screenshots/pomelli.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -327,10 +305,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>رفع إنتاجية التطوير بشكل كبير</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-antigravity.png
-      </div>
+      <img src="screenshots/antigravity.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -339,7 +314,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   </div>
 </div>
 
-<!-- ==================== SLIDE 08: LUMIERE ==================== -->
+<!-- ==================== SLIDE 08: VEO 3 / 3.1 ==================== -->
 <div class="slide">
   <div class="slide-bg"></div>
   <div class="google-logo google-logo-tr"><img src="logos/google.png" alt=""></div>
@@ -348,20 +323,16 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   <div class="google-line google-line-bl"></div>
   <div class="slide-content">
     <div class="tag">⚡ الأداة الثامنة</div>
-    <div class="tool-name">LUMIERE</div>
-    <div class="tool-sub">lumiere.google</div>
-    <p class="tool-desc">نموذج فيديو من جوجل — حوّل النص إلى فيديو واقعي.</p>
+    <div class="tool-name">VEO 3 / 3.1</div>
+    <p class="tool-desc" style="margin-top:24px">نموذج فيديو من جوجل — أقوى منافس لـ Sora.</p>
     <ul class="tool-features">
-      <li><strong>Text to Video</strong> — نص يتحول لفيديو</li>
+      <li><strong>Text to Video</strong> — نص يتحول لفيديو واقعي</li>
       <li>تحرير فيديو بالذكاء الاصطناعي</li>
       <li><strong>تحريك الصور</strong> وتحويلها لفيديو</li>
-      <li>إنشاء فيديوهات عالية الجودة</li>
+      <li>إنشاء فيديوهات عالية الجودة والدقة</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-lumiere.png
-      </div>
+      <img src="screenshots/veo.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -389,10 +360,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>مراجعة كود وتحسين الأداء</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-jules.png
-      </div>
+      <img src="screenshots/jules.png" alt="">
     </div>
   </div>
   <div class="watermark">
@@ -411,7 +379,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
   <div class="slide-content">
     <div class="tag">⚡ الأداة العاشرة</div>
     <div class="tool-name">DISCO</div>
-    <div class="tool-sub">disco.google</div>
+    <div class="tool-sub">labs.google.com/disco</div>
     <p class="tool-desc">مشروع تجريبي من جوجل — تجارب ويب تفاعلية وإبداعية.</p>
     <ul class="tool-features">
       <li><strong>تجارب ويب</strong> جديدة ومبتكرة</li>
@@ -420,10 +388,7 @@ body{background:#0a0a0f;font-family:'Tajawal',sans-serif;display:flex;flex-direc
       <li>استكشاف تقنيات الجيل القادم</li>
     </ul>
     <div class="screenshot-box">
-      <div class="screenshot-placeholder">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-        screenshot-disco.png
-      </div>
+      <img src="screenshots/disco.png" alt="">
     </div>
   </div>
   <div class="watermark">
