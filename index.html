@@ -309,7 +309,7 @@
             font-size: 15px;
         }
 
-        /* Section 03: Work & Contact */
+        /* Section 03: Contact */
         .work-contact {
             padding-top: 120px;
             padding-bottom: 80px;
@@ -318,50 +318,7 @@
             justify-content: center;
         }
 
-        .work-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-bottom: 80px;
-        }
-
-        .work-card {
-            background: #1e0a3a;
-            height: 300px;
-            border-radius: 15px;
-            overflow: hidden;
-            position: relative;
-            border: 1px solid #3b0764;
-            transition: 0.3s;
-            display: block;
-            text-decoration: none;
-        }
-
-        .work-card img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s;
-        }
-
-        .work-card:hover img {
-            transform: scale(1.05);
-        }
-
-        .work-card .card-label {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            padding: 15px;
-            background: linear-gradient(transparent, rgba(18, 0, 36, 0.9));
-            color: #fff;
-            font-weight: 600;
-        }
-
         .contact-info-final {
-            border-top: 1px solid rgba(168, 85, 247, 0.2);
-            padding-top: 50px;
             text-align: center;
         }
 
@@ -377,60 +334,6 @@
         }
 
         .hide { display: none; }
-
-        /* Lightbox Modal */
-        .lightbox-modal {
-            display: none;
-            position: fixed;
-            z-index: 1000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(18, 0, 36, 0.95);
-            backdrop-filter: blur(8px);
-            justify-content: center;
-            align-items: center;
-            cursor: pointer;
-        }
-
-        .lightbox-modal.active {
-            display: flex;
-        }
-
-        .lightbox-content {
-            max-width: 85%;
-            max-height: 85vh;
-            border-radius: 15px;
-            box-shadow: 0 0 80px rgba(168, 85, 247, 0.6);
-            animation: zoomIn 0.3s ease;
-        }
-
-        @keyframes zoomIn {
-            from { transform: scale(0.5); opacity: 0; }
-            to { transform: scale(1); opacity: 1; }
-        }
-
-        .close-btn {
-            position: absolute;
-            top: 30px;
-            right: 30px;
-            color: #ffffff;
-            font-size: 50px;
-            font-weight: 300;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-
-        html[dir="rtl"] .close-btn {
-            right: auto;
-            left: 30px;
-        }
-
-        .close-btn:hover {
-            color: #a855f7;
-            transform: rotate(90deg);
-        }
 
         /* Mobile Responsive */
         @media (max-width: 768px) {
@@ -495,8 +398,6 @@
             .intro-text { font-size: 15px; margin-bottom: 40px; }
             .services-grid { grid-template-columns: 1fr; }
             .work-contact { padding-top: 80px; }
-            .work-grid { grid-template-columns: 1fr; }
-            .work-card { height: 220px; }
             .number-bg {
                 font-size: 100px;
                 right: 5%;
@@ -546,9 +447,6 @@
                 <a href="#about">
                     <span class="en">Services</span><span class="ar hide">خدماتي</span>
                 </a>
-                <a href="#work">
-                    <span class="en">Work</span><span class="ar hide">أعمالي</span>
-                </a>
                 <a href="#contact">
                     <span class="en">Contact</span><span class="ar hide">تواصل</span>
                 </a>
@@ -575,7 +473,7 @@
             </p>
             
             <div class="btn-box">
-                <a href="https://wa.me/966509668852" target="_blank">
+                <a href="https://wa.me/966582033530" target="_blank">
                     <span class="en">Start a Project</span>
                     <span class="ar hide">ابدأ مشروعاً</span>
                 </a>
@@ -650,47 +548,16 @@
         <span class="number-bg">02</span>
     </section>
 
-    <section class="work-contact" id="work">
+    <section class="work-contact" id="contact">
         <div class="content-wrapper">
-            <h2 class="section-title">
-                <span class="en">Featured Work</span>
-                <span class="ar hide">أعمال مميزة</span>
-            </h2>
-
-            <div class="work-grid" id="contact">
-                <a href="https://enssia.site/" target="_blank" class="work-card">
-                    <img src="website.png" alt="Research Company Website">
-                    <div class="card-label">
-                        <span class="en">Research Company Website</span>
-                        <span class="ar hide">موقع شركة أبحاث</span>
-                    </div>
-                </a>
-
-                <a href="#" class="work-card brand-card">
-                    <img src="brand1.png" alt="Branding Identity 1">
-                    <div class="card-label">
-                        <span class="en">Brand Identity Project 1</span>
-                        <span class="ar hide">مشروع هوية بصرية 1</span>
-                    </div>
-                </a>
-
-                <a href="#" class="work-card brand-card">
-                    <img src="brand2.png" alt="Branding Identity 2">
-                    <div class="card-label">
-                        <span class="en">Brand Identity Project 2</span>
-                        <span class="ar hide">مشروع هوية بصرية 2</span>
-                    </div>
-                </a>
-            </div>
-
             <div class="contact-info-final">
                 <h2 class="section-title">
                     <span class="en">Let's Work Together</span>
                     <span class="ar hide">لنعمل معاً</span>
                 </h2>
                 <p>
-                    <span class="en">WhatsApp: <span>+966 509668852</span></span>
-                    <span class="ar hide">واتساب: <span>+966 509668852</span></span>
+                    <span class="en">WhatsApp: <span dir="ltr">+966 58 203 3530</span></span>
+                    <span class="ar hide">واتساب: <span dir="ltr">+966 58 203 3530</span></span>
                 </p>
                 <p>
                     <span class="en">Email: <span>abdulrahman.ai.org@gmail.com</span></span>
@@ -700,11 +567,6 @@
         </div>
         <span class="number-bg">03</span>
     </section>
-
-    <div id="lightbox-modal" class="lightbox-modal">
-        <span class="close-btn">&times;</span>
-        <img class="lightbox-content" id="lightbox-img">
-    </div>
 
     <script>
         function setLanguage(lang) {
@@ -738,29 +600,6 @@
                 setLanguage('en');
             }
         };
-
-        const modal = document.getElementById('lightbox-modal');
-        const modalImg = document.getElementById('lightbox-img');
-        const closeBtn = document.querySelector('.close-btn');
-        const brandCards = document.querySelectorAll('.brand-card');
-
-        brandCards.forEach(card => {
-            card.addEventListener('click', function(e) {
-                e.preventDefault(); 
-                modal.classList.add('active');
-                modalImg.src = this.querySelector('img').src;
-            });
-        });
-
-        closeBtn.addEventListener('click', () => {
-            modal.classList.remove('active');
-        });
-
-        modal.addEventListener('click', (e) => {
-            if (e.target !== modalImg) {
-                modal.classList.remove('active');
-            }
-        });
     </script>
 </body>
 </html>
